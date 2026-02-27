@@ -1,0 +1,3 @@
+member_roles:
+  - principal: "group:team-it-support@kramphub.com"
+    roles: ["roles/secretmanager.secretAccessor", "roles/aiplatform.user"]

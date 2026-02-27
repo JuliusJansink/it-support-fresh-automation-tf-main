@@ -1,0 +1,7 @@
+atlassian-python-api==3.41.0
+markdownify==0.14.1
+beautifulsoup4==4.12.3
+google-cloud-bigquery==3.13.0
+google-cloud-storage==2.10.0
+google-cloud-secret-manager==2.16.4
+functions-framework==3.5.0

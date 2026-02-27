@@ -1,0 +1,21 @@
+steps:
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    id: 'delete-old-jobs'
+    entrypoint: 'bash'
+    args:
+      - '-c'
+      - |
+        echo "Deleting old jobs to allow terraform to recreate them..."
+        gcloud run jobs delete fresh-service-export-job \
+          --region=europe-west1 \
+          --project=kg-it-support-fresh-auto-stg \
+          --quiet || echo "Export job already deleted"
+        
+        gcloud run jobs delete fresh-service-tickets-job \
+          --region=europe-west1 \
+          --project=kg-it-support-fresh-auto-stg \
+          --quiet || echo "Tickets job already deleted"
+        
+        echo "Jobs deleted successfully"
+
+timeout: 300s

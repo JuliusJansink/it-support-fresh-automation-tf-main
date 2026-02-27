@@ -1,0 +1,9 @@
+requests
+urllib3
+numpy
+pandas
+joblib
+scikit-learn
+google-generativeai
+google-cloud-bigquery
+google-cloud-secret-manager

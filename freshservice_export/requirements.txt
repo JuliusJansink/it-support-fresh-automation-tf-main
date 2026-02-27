@@ -1,0 +1,11 @@
+google-cloud-logging==3.11.3
+pandas==2.2.3
+pandas-gbq==0.23.1
+requests==2.32.4
+tenacity==8.2.0
+pyarrow==17.0.0
+google-cloud-secret-manager==2.18.2
+gcsfs==2024.10.0
+fsspec==2024.10.0
+pytest==8.3.4
+functions-framework==3.8.2

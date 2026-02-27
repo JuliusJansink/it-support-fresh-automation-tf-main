@@ -1,0 +1,9 @@
+google-cloud-logging==3.11.3
+pandas==2.2.3
+pandas-gbq==0.23.1
+requests==2.32.4
+tenacity==8.2.0
+google-cloud-secret-manager==2.18.2
+google-cloud-bigquery==3.25.0
+functions-framework==3.8.2
+urllib3==2.6.3
